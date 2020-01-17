@@ -1,1 +1,1 @@
-Design doc here
+﻿Simple design
